@@ -1,0 +1,33 @@
+{
+  "name": "browser-cdp",
+  "version": "1.0.0",
+  "description": "Chrome DevTools Protocol browser automation for AI agents",
+  "main": "browser_cdp.py",
+  "author": "akerzhan",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "automation",
+    "cdp",
+    "chrome",
+    "devtools",
+    "ai",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akerzhan/browser-cdp"
+  },
+  "files": [
+    "SKILL.md",
+    "browser_cdp.py",
+    "cli.py",
+    "__init__.py",
+    "package.json"
+  ],
+  "dependencies": {
+    "python": ">=3.8",
+    "websocket-client": ">=1.0.0",
+    "requests": ">=2.25.0"
+  }
+}
